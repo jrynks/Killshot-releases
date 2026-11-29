@@ -1,23 +1,27 @@
-# Killshot v0.1.0-beta.3
+# Killshot v0.1.0-beta.4
 
 **Unsigned experimental tester prerelease. Not production-qualified. Formal
 legal/privacy and independent Responsible AI launch reviews remain pending.**
 
-## Changed since beta.2
+## Changed since beta.3
 
-- **Workshop canvases:** child-note arrows use clear straight lanes, including
-  off-center openings. When a card blocks the way, the router prefers fewer
-  bends. Notes stay in place; unavoidable crossings still have line bridges.
-- **Artemis Tour:** 22 brief stops in five chapters, with optional details,
-  saved-stop resume and a model/safety readiness check before the first project.
-- **Settings and skills:** horizontal section tabs, grouped controls and a
-  **Change model** shortcut. The Skills library shows each instruction once in a
-  numbered step path. Model and consent drafts are retained across section changes.
-- **Linked accounts:** eligible ChatGPT accounts and experimental, unofficial
-  SuperGrok / X Premium+ device sign-in. Pending sign-in prompts survive refresh;
-  project verification uses the linked account rather than the API-key path.
-  Automatic model selection preserves manual choices; applying a primary
-  connection does not turn on fallback. No live plan or quota is guaranteed.
+- **Sources-first navigation, Stories & Swarm IA:** refreshed desktop shell,
+  sources-first project navigation, Pixar-style shared Stories and Canvas Story
+  replay with explicit error recovery, orchestrated missions, fuller workshop
+  notes, and Brain/Swarm carousel & layout polish.
+- **Local Model Control Plane:** unified local metering and governance with
+  atomic concurrent spend caps, an exception inbox, project triggers (with
+  overlap protection), and pre-model prompt-injection screening, without
+  weakening safety-evaluator isolation.
+- **Artemis Tour & onboarding refresh:** 24 brief stops in five chapters,
+  updated for the new IA, Stories and Swarm, with saved-stop resume, OAuth
+  refresh hardening, and a model/safety readiness check before the first project.
+- **Chat, Brain & PRD reliability:** improved chat request recovery, Brain
+  compaction/synthesis framing preservation, PRD inline-mark normalization, and
+  automatic model retest improvements.
+- **Security & integration hardening:** bundled Killshot VS Code extension
+  0.1.4 (hardened Windows `terminal.run` direct spawning), SSRF-hardened remote
+  source freshness checks, and bounded MCP tool discovery pagination.
 
 ## Included workflows
 
@@ -36,10 +40,10 @@ live VS Code coding workspace. This beta brings together:
 
 ## Downloads
 
-- `Killshot-0.1.0-beta.3-win-x64.exe`
-- `Killshot-0.1.0-beta.3-linux-x86_64.AppImage`
+- `Killshot-0.1.0-beta.4-win-x64.exe`
+- `Killshot-0.1.0-beta.4-linux-x86_64.AppImage`
 - `SHA256SUMS.txt` and required redistribution notices/materials.
-- `Killshot-0.1.0-beta.3-image-third-party-sources.tar.gz` with the image libraries'
+- `Killshot-0.1.0-beta.4-image-third-party-sources.tar.gz` with the image libraries'
   upstream sources, build recipes, patches and licenses.
 
 Only Windows x64 and Linux x64 are in this tester release. Packages are unsigned.
@@ -58,9 +62,10 @@ pass does not prove accuracy. Additional local voice/transcription models downlo
 Linux needs an unlocked supported keyring. Peer networking/firewall approval is optional.
 Optional project AI sharing sends authorized task evidence to the selected peer
 and its configured model/evaluator services; those services' terms and charges apply.
-Linux also needs permitted user namespaces; Ubuntu 24.04 may require an
-administrator-approved AppArmor profile for this AppImage. Killshot refuses
-disabled Chromium sandboxing rather than silently bypassing it.
+Linux also needs permitted user namespaces: on Ubuntu 24.04, configure an
+administrator-approved AppArmor user-namespace allowance for this specific
+AppImage. Packaged Linux Killshot refuses `--no-sandbox` and disabled Chromium
+sandboxing rather than silently bypassing it; do not disable system protections.
 
 Linked account support depends on provider terms, plan and model availability;
 the SuperGrok subscription route is unofficial and distinct from xAI API-key billing.

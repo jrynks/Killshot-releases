@@ -13,33 +13,38 @@ Swarm and Assemble to move the work forward with human review.
 
 ## In this beta
 
-- Artemis guides you through 22 short steps in five chapters, from setup to a
+- Artemis guides you through 24 short steps in five chapters, from setup to a
   first-project readiness check. Extra detail is optional.
-- Workshop child-note arrows prefer straight paths and fewer turns around cards,
-  without moving your notes.
-- Global and Project settings group related controls into cards and section tabs.
-  **Change model** opens the primary model picker; the Skills library shows each
-  workflow once in a connected, numbered step path.
-- Model-assisted workshops, research and conversations with visible activity.
+- Refreshed shell, canvas, Stories, Brain and Swarm surfaces with clearer
+  workspace navigation and workshop child-note arrows that prefer straight paths
+  and fewer turns around cards without moving your notes.
+- Local Model Control Plane with spend caps, an exception inbox and project
+  triggers, alongside Global and Project settings grouped into cards and section
+  tabs (**Change model** opens the primary model picker; the Skills library shows
+  each workflow once in a connected, numbered step path).
+- Chat request recovery plus model-assisted workshops, research and conversations
+  with visible activity.
 - Recording/transcription review against originals before sharing.
 - A live VS Code connection rather than an exported Build Kit.
-- Bundled Killshot extension 0.1.3, using Copilot tools and MCP instead of the
-  deprecated `@killshot` chat participant.
+- Bundled Killshot extension 0.1.4, using Copilot tools and MCP instead of the
+  deprecated `@killshot` chat participant, with hardened Windows command
+  execution.
 - Optional project-level VS Code AI sharing between connected peers.
-- Project backups, recovery keys and permission-controlled peer collaboration.
+- Project backups, recovery keys, permission-controlled peer collaboration and
+  security/reliability hardening.
 - A separately consented safety evaluator; its pass is not an accuracy guarantee.
 
 ## Downloads
 
-The tester prerelease is **v0.1.0-beta.3** for **Windows x64** and **Linux x64**.
+The tester prerelease is **v0.1.0-beta.4** for **Windows x64** and **Linux x64**.
 macOS, Microsoft Store and Mac App Store distribution are not part of this launch.
 
-Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.3):
+Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.4):
 
 | Platform | Asset |
 | --- | --- |
-| Windows x64 | `Killshot-0.1.0-beta.3-win-x64.exe` |
-| Linux x64 | `Killshot-0.1.0-beta.3-linux-x86_64.AppImage` |
+| Windows x64 | `Killshot-0.1.0-beta.4-win-x64.exe` |
+| Linux x64 | `Killshot-0.1.0-beta.4-linux-x86_64.AppImage` |
 | Verification | `SHA256SUMS.txt` and required third-party notices/materials |
 
 Use the [releases page](https://github.com/jrynks/Killshot-releases/releases),
@@ -61,9 +66,11 @@ repository; application source is not published here.
 - On Linux, make the verified AppImage executable and run it. Keep a working,
   unlocked GNOME Keyring or KWallet; setup stops if protected storage is unavailable.
   The binary uses the Ubuntu 24.04 runtime baseline. Older distributions may not
-  load its native components. User namespaces must also be permitted. Ubuntu 24.04 may need an
-  administrator-approved AppArmor profile for the specific AppImage. Killshot
-  refuses to run with Chromium sandboxing disabled; do not disable system protections.
+  load its native components. Unprivileged user namespaces must also be permitted:
+  on Ubuntu 24.04, configure an administrator-approved AppArmor user-namespace
+  allowance for this specific AppImage. Packaged Linux Killshot refuses to start
+  with `--no-sandbox` or Chromium sandboxing disabled; never disable system
+  protections.
 - Choose a primary connection and a different, separately consented safety evaluator.
   Killshot for VS Code remains the default. Eligible ChatGPT accounts can link in
   the browser; SuperGrok / X Premium+ device sign-in is experimental, unofficial
@@ -93,7 +100,7 @@ Retry from **Global settings > Connections & services > Killshot for VS Code** i
 
 Use normal Copilot Agent chat with `#killshotProjects`, `#killshotReadProject`
 and `#killshotSearchProject`, or an approved MCP client. Do not select
-`@killshot`; that deprecated chat entry is removed in extension 0.1.3.
+`@killshot`; that deprecated chat entry was removed in extension 0.1.3 (this beta bundles 0.1.4).
 Live project context requires Killshot to be open and unlocked. If the old chat
 entry remains after upgrading, save your work and restart VS Code.
 
@@ -119,7 +126,7 @@ No private support-upload route is established for this tester release.
 ## Third-party components
 
 The release includes per-platform notices and native media source materials, plus
-`Killshot-0.1.0-beta.3-image-third-party-sources.tar.gz` for the separately shipped
+`Killshot-0.1.0-beta.4-image-third-party-sources.tar.gz` for the separately shipped
 image libraries. It contains upstream sources, build recipes, patches, licenses
 and hashes. Third-party modification, replacement and relinking rights are not
 restricted by the proprietary evaluation terms.
