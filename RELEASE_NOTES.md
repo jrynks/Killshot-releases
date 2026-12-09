@@ -1,38 +1,25 @@
-# Killshot v0.1.0-beta.5
+# Killshot v0.1.0-beta.6
 
 **Unsigned experimental tester prerelease. Not production-qualified. Formal
 legal/privacy and independent Responsible AI launch reviews remain pending.**
 
-## Changed since beta.4
+## Changed since beta.5
 
-- **One-row header:** the header never wraps. At narrow widths, less-used
-  controls move into **⋯**, which shows a dot only when something needs you.
-- **Inbox decision cards:** the badge counts decisions, not every held output.
-  A dot marks status alerts, and **Discard changes** confirms from a card's **⋯** menu.
-- **Chat-first Pantheon dock:** drafts, coaching and starters no longer crowd the
-  conversation, and deferred work reads **Waiting**, not **Working**. New
-  specialists cover responsible AI (Dike), security (Argus) and architecture (Daedalus).
-- **Calmer, simpler pages:** screens across the app, including Sources, Preview,
-  Symposium and every settings page, lead with status and one primary action,
-  with explanations behind **About**.
-- **Oracle:** the 3D map opens on a decluttered overview that names clusters,
-  and the Oracle toolbar stays on one row.
-- **Forge:** readiness and **Set up / Open / Continue in VS Code** fit on one
-  screen, and a stalled readiness check says so and offers **Retry readiness**.
-- **Guided stories:** Hunt is now Guided stories, and Odyssey lists real stories
-  only: characters, a problem, a change and an arc.
-- **Canvases:** AI layouts are roomier and use standard Figma/Miro-style
-  connectors. **Tidy up** in the Organize menu re-lays out notes without AI, and
-  one Undo reverses it.
-- **Current product names everywhere:** Odyssey, Oracle, Pantheon, Symposium,
-  Masquerade and Forge, in screens and service messages alike.
-- **Onboarding and Help:** a refreshed 13-stop Artemis tour, and a chaptered
-  **Help** manual in the profile menu.
-- **Also new since beta.4:** a recovery passphrase replaces the recovery key;
-  Workshop Mode, executive story and readout exports, backlog push previews and an
-  opt-in Local MCP server; Artemis Gardener drafts; local video reviews replace
-  Gemini whole-video uploads, and online video imports are added; the safety
-  check never reviews output its own model wrote.
+- **Forge Kit naming:** the kit's files and the replies your coding agent gets
+  now say Forge Kit, as the app does. Killshot for VS Code 0.2.3, bundled here,
+  uses the same names. Tool and protocol names are unchanged, so older and newer
+  versions keep working together.
+- **GitHub is the only download:** Killshot ships only from this release page, as
+  the Windows x64 installer and the Linux x64 AppImage. Microsoft Store and Mac
+  App Store packaging has been removed.
+- **yt-dlp corresponding source:** the release now includes
+  `Killshot-0.1.0-beta.6-yt-dlp-sources.tar.gz`, the complete source for the
+  bundled yt-dlp downloader and every library built into it. The in-app
+  third-party notices say where to find it. The beta.5 release now carries
+  the same archive.
+
+For everything new since beta.4, see the
+[beta.5 release notes](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.5).
 
 ## Included workflows
 
@@ -51,17 +38,20 @@ live VS Code coding workspace. This beta brings together:
 
 ## Downloads
 
-- `Killshot-0.1.0-beta.5-win-x64.exe`
-- `Killshot-0.1.0-beta.5-linux-x86_64.AppImage`
+- `Killshot-0.1.0-beta.6-win-x64.exe`
+- `Killshot-0.1.0-beta.6-linux-x86_64.AppImage`
 - `SHA256SUMS.txt` and required redistribution notices/materials.
-- `Killshot-0.1.0-beta.5-image-third-party-sources.tar.gz` with the image libraries'
+- `Killshot-0.1.0-beta.6-image-third-party-sources.tar.gz` with the image libraries'
   upstream sources, build recipes, patches and licenses (sharp-libvips 1.3.4,
   libvips 8.18.7).
+- `Killshot-0.1.0-beta.6-yt-dlp-sources.tar.gz` with the complete corresponding
+  source for the bundled yt-dlp executables: yt-dlp, its build recipe, and every
+  library and package built into them.
 
 The online-video downloader is the unmodified yt-dlp 2026.12.06 standalone
-executable (GPL-3.0-or-later), listed in the notices. Its source, pinned
-dependencies and build instructions are at
-<https://github.com/yt-dlp/yt-dlp/tree/2026.12.06>.
+executable (GPL-3.0-or-later), listed in the notices. Its complete corresponding
+source is `Killshot-0.1.0-beta.6-yt-dlp-sources.tar.gz` above; yt-dlp's own
+source is also at <https://github.com/yt-dlp/yt-dlp/tree/2026.12.06>.
 
 Only Windows x64 and Linux x64 are in this tester release. Packages are unsigned.
 Automated native checks run on Windows Server 2022 and Ubuntu 24.04 x64; consumer
@@ -88,7 +78,7 @@ Linked account support depends on provider terms, plan and model availability;
 the SuperGrok subscription route is unofficial and distinct from xAI API-key billing.
 Never post device codes, account identifiers or tokens in public issues.
 
-This beta bundles Killshot for VS Code 0.2.1. Each launch updates an older copy
+This beta bundles Killshot for VS Code 0.2.3. Each launch updates an older copy
 in any VS Code profile that has one.
 
 **Unresolved tester report:** **Workspace locked / The local service stopped**
@@ -98,10 +88,11 @@ workspace and use **Show diagnostics folder** in Killshot's system-tray menu to
 collect startup details. Do not delete/recreate the workspace or post unreviewed
 logs publicly.
 
-Before upgrading, back up projects and keep your existing recovery key file:
-older copies of the operating folder still recover with it. Beta.5 asks you to
-set a recovery passphrase, which replaces the key for the current folder. Then
-back up the complete operating folder again. Install manually when
+Before upgrading, back up projects. If you are coming from beta.4 or earlier,
+keep your existing recovery key file: older copies of the operating folder still
+recover with it. Killshot then asks you to set a recovery passphrase, which
+replaces the key for the current folder; back up the complete operating folder
+again afterwards. Install manually when
 moving from an alpha; the old updater may still point at the private source
 repository. Quit before installation or AppImage replacement. Update notices never
 install automatically, and downgrade compatibility is not promised.

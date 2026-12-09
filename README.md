@@ -31,7 +31,7 @@ Pantheon and Symposium to move the work forward with human review.
 - Recording/transcription review against originals before sharing. Video reviews
   run locally, and online video imports are available.
 - A live VS Code connection rather than an exported Forge Kit.
-- Bundled Killshot for VS Code 0.2.1, using Copilot tools and MCP instead of the
+- Bundled Killshot for VS Code 0.2.3, using Copilot tools and MCP instead of the
   deprecated `@killshot` chat participant.
 - Optional project-level VS Code AI sharing between connected peers.
 - Project backups, a recovery passphrase, permission-controlled peer
@@ -59,15 +59,15 @@ Pantheon and Symposium to move the work forward with human review.
 
 ## Downloads
 
-The tester prerelease is **v0.1.0-beta.5** for **Windows x64** and **Linux x64**.
-macOS, Microsoft Store and Mac App Store distribution are not part of this launch.
+The tester prerelease is **v0.1.0-beta.6** for **Windows x64** and **Linux x64**.
+macOS is not part of this release.
 
-Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.5):
+Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.6):
 
 | Platform | Asset |
 | --- | --- |
-| Windows x64 | `Killshot-0.1.0-beta.5-win-x64.exe` |
-| Linux x64 | `Killshot-0.1.0-beta.5-linux-x86_64.AppImage` |
+| Windows x64 | `Killshot-0.1.0-beta.6-win-x64.exe` |
+| Linux x64 | `Killshot-0.1.0-beta.6-linux-x86_64.AppImage` |
 | Verification | `SHA256SUMS.txt` and required third-party notices/materials |
 
 Use the [releases page](https://github.com/jrynks/Killshot-releases/releases),
@@ -124,16 +124,16 @@ Retry from **Global settings > Connections & services > Killshot for VS Code** i
 
 Use normal Copilot Agent chat with `#killshotProjects`, `#killshotReadProject`
 and `#killshotSearchProject`, or an approved MCP client. Do not select
-`@killshot`; that deprecated chat entry was removed in extension 0.1.3 (this beta bundles 0.2.1).
+`@killshot`; that deprecated chat entry was removed in extension 0.1.3 (this beta bundles 0.2.3).
 Live project context requires Killshot to be open and unlocked. If the old chat
 entry remains after upgrading, save your work and restart VS Code.
 
 ## Upgrading and getting help
 
-Before upgrading, back up projects and keep your existing recovery key file: older
-copies of the operating folder still recover with it. This beta asks you to set a
-recovery passphrase, which replaces the key for the current folder; then back up
-the complete operating folder again. Quit Killshot before
+Before upgrading, back up projects. Coming from beta.4 or earlier, also keep your
+existing recovery key file: older copies of the operating folder still recover with
+it. Killshot asks you to set a recovery passphrase, which replaces the key for the
+current folder; then back up the complete operating folder again. Quit Killshot before
 running an installer or replacing an AppImage. Moving from an alpha requires manual
 installation: older updaters may not discover this repository. No downgrade
 compatibility is promised. Beta update checks open downloads; they do not silently
@@ -153,12 +153,12 @@ No private support-upload route is established for this tester release.
 ## Third-party components
 
 The release includes per-platform notices and native media source materials, plus
-`Killshot-0.1.0-beta.5-image-third-party-sources.tar.gz` for the separately shipped
+`Killshot-0.1.0-beta.6-image-third-party-sources.tar.gz` for the separately shipped
 image libraries. It contains upstream sources, build recipes, patches, licenses
 and hashes. Third-party modification, replacement and relinking rights are not
 restricted by the proprietary evaluation terms.
 
 The online-video downloader is the unmodified yt-dlp 2026.12.06 standalone
 executable (GPL-3.0-or-later), a separate program listed in the notices. Its
-source, pinned dependencies and build instructions are at
-<https://github.com/yt-dlp/yt-dlp/tree/2026.12.06>.
+complete corresponding source, covering yt-dlp, its build recipe and every library
+and package built into it, is `Killshot-0.1.0-beta.6-yt-dlp-sources.tar.gz`.
