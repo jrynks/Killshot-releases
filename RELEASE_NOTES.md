@@ -81,12 +81,21 @@ Never post device codes, account identifiers or tokens in public issues.
 This beta bundles Killshot for VS Code 0.2.3. Each launch updates an older copy
 in any VS Code profile that has one.
 
-**Unresolved tester report:** **Workspace locked / The local service stopped**
-on Windows is not diagnosed or claimed fixed by this release. The VS Code
-extension's automatic installation was confirmed separately. Keep the existing
-workspace and use **Show diagnostics folder** in Killshot's system-tray menu to
-collect startup details. Do not delete/recreate the workspace or post unreviewed
-logs publicly.
+**Known issue on Windows (beta.5 and beta.6):** if the operating folder is in
+OneDrive, or another program is using its files, Killshot can stop on **Workspace
+locked / The local service stopped**. Quit Killshot from its system-tray menu,
+pause OneDrive syncing (or close the other program), then start Killshot again.
+Don't choose **Unlock workspace**, **Choose a new folder** or **Recover a folder**
+for this: in these betas, Unlock can move the vault aside and start an empty
+workspace. The next beta fixes this.
+
+If you already chose **Unlock workspace**, nothing was deleted. If Killshot then
+showed an empty workspace, your previous vault files were moved into a
+`vault-backup-<date and time>` folder inside the operating folder (there may be
+more than one). Leave the operating folder as it is and
+[open an issue](https://github.com/jrynks/Killshot-releases/issues) to contact the
+maintainer before changing anything. **Show diagnostics folder** in the
+system-tray menu collects startup details; review and redact them before sharing.
 
 Before upgrading, back up projects. If you are coming from beta.4 or earlier,
 keep your existing recovery key file: older copies of the operating folder still

@@ -139,12 +139,21 @@ installation: older updaters may not discover this repository. No downgrade
 compatibility is promised. Beta update checks open downloads; they do not silently
 install them.
 
-**Unresolved tester report:** a Windows tester saw **Workspace locked / The local
-service stopped**. Its cause has not been established, and this beta does not claim
-to fix it. This is separate from extension installation. Keep the existing
-workspace; do not delete or recreate it to troubleshoot the extension. Use
-**Show diagnostics folder** in Killshot's system-tray menu to collect startup
-details, and review/redact them before sharing through an appropriate channel.
+**Known issue on Windows (beta.5 and beta.6):** if the operating folder is in
+OneDrive, or another program is using its files, Killshot can stop on **Workspace
+locked / The local service stopped**. Quit Killshot from its system-tray menu,
+pause OneDrive syncing (or close the other program), then start Killshot again.
+Don't choose **Unlock workspace**, **Choose a new folder** or **Recover a folder**
+for this: in these betas, Unlock can move the vault aside and start an empty
+workspace. The next beta fixes this.
+
+If you already chose **Unlock workspace**, nothing was deleted. If Killshot then
+showed an empty workspace, your previous vault files were moved into a
+`vault-backup-<date and time>` folder inside the operating folder (there may be
+more than one). Leave the operating folder as it is and
+[open an issue](https://github.com/jrynks/Killshot-releases/issues) to contact the
+maintainer before changing anything. **Show diagnostics folder** in the
+system-tray menu collects startup details; review and redact them before sharing.
 
 Public issues are for non-sensitive bug descriptions. Never upload project
 material, credentials, recovery keys, crash dumps or unreviewed historical logs.
