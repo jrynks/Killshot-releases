@@ -8,43 +8,66 @@ coding workspace.
 
 Killshot brings Preparation, Discover, Disrupt, Design, Develop and Preview into
 one encrypted desktop workspace. Keep source citations close to decisions, explore
-grounded and inferred concepts in Brain, work on canvases, and use Artemis, Chat,
-Swarm and Assemble to move the work forward with human review.
+grounded and inferred concepts in Oracle, work on canvases, and use Artemis, Chat,
+Pantheon and Symposium to move the work forward with human review.
 
 ## In this beta
 
-- Artemis guides you through 24 short steps in five chapters, from setup to a
-  first-project readiness check. Extra detail is optional.
-- Refreshed shell, canvas, Stories, Brain and Swarm surfaces with clearer
-  workspace navigation and workshop child-note arrows that prefer straight paths
-  and fewer turns around cards without moving your notes.
-- Local Model Control Plane with spend caps, an exception inbox and project
-  triggers, alongside Global and Project settings grouped into cards and section
-  tabs (**Change model** opens the primary model picker; the Skills library shows
-  each workflow once in a connected, numbered step path).
+- Artemis guides you through a 13-stop tour in five chapters, with hands-on
+  steps: add a source, add a note and send a Pantheon message. **Help** in the
+  profile menu is a chaptered instruction manual.
+- Calmer screens throughout: a one-row header with **⋯**, an Inbox that counts
+  decision cards, a chat-first Pantheon dock, an Oracle overview that names
+  clusters, and status-first settings pages.
+- Roomier AI canvas layouts with standard Figma/Miro-style connectors, and
+  **Tidy up**, which re-lays out notes without AI.
+- Odyssey lists real stories only, and Hunt is now **Guided stories**.
+- Pantheon specialists for responsible AI (Dike), security (Argus) and
+  architecture (Daedalus).
+- Local Model Control Plane with spend caps, an Inbox of decisions and project
+  triggers.
 - Chat request recovery plus model-assisted workshops, research and conversations
   with visible activity.
-- Recording/transcription review against originals before sharing.
-- A live VS Code connection rather than an exported Build Kit.
-- Bundled Killshot extension 0.1.4, using Copilot tools and MCP instead of the
-  deprecated `@killshot` chat participant, with hardened Windows command
-  execution.
+- Recording/transcription review against originals before sharing. Video reviews
+  run locally, and online video imports are available.
+- A live VS Code connection rather than an exported Forge Kit.
+- Bundled Killshot for VS Code 0.2.1, using Copilot tools and MCP instead of the
+  deprecated `@killshot` chat participant.
 - Optional project-level VS Code AI sharing between connected peers.
-- Project backups, recovery keys, permission-controlled peer collaboration and
-  security/reliability hardening.
+- Project backups, a recovery passphrase, permission-controlled peer
+  collaboration and security/reliability hardening.
+- **AI-First Transformation Hub & cross-role handoffs:** 5 dedicated AI
+  Transformation canvases, deterministic SVG/JSON UX visual exports in Forge
+  Kits, local Executive Readout exports (PDF, self-contained HTML, PowerPoint
+  `.pptx`), Backlog exports (GitHub Issues, Jira/Linear/Azure DevOps CSV +
+  approved MCP push preview), and a Customer Workshop Facilitation Mode (plain-English
+  AI Facilitator labels, synced timer, blind dot-voting, curated agenda).
+- **External tool hub & Figma design bridge:** 12 first-class OAuth 2.1 hosted
+  MCP plugins (Figma, Microsoft Work IQ, Atlassian, Linear, Notion, Miro,
+  Sentry, Supabase, Vercel, Context7, Higgsfield, Bright Data), a shared Figma
+  design & Variables/tokens registry (`spec/figma/` and `spec/design-tokens.json`),
+  and cross-domain ingestion of Figma & build records into Oracle and PRD context.
+- **Shared build loop & Local Loopback MCP Server:** shared build activity,
+  `ASSUMPTIONS.md` back-sync with 1-click promotion to Decisions/PRD, embedded
+  loopback-only live prototype preview (`killshot-preview:`), and an opt-in
+  token-protected Local MCP Server (`127.0.0.1`) for Cursor, Windsurf, Claude
+  Code, Copilot CLI, and JetBrains.
+- **Model-free Contributor onboarding & `mailto:` invites:** invite-first setup
+  without a local model wall, `mailto:` invitation composer with download links
+  and minimal steps, and confirmation-gated `killshot-peer:` OS deep links.
 - A separately consented safety evaluator; its pass is not an accuracy guarantee.
 
 ## Downloads
 
-The tester prerelease is **v0.1.0-beta.4** for **Windows x64** and **Linux x64**.
+The tester prerelease is **v0.1.0-beta.5** for **Windows x64** and **Linux x64**.
 macOS, Microsoft Store and Mac App Store distribution are not part of this launch.
 
-Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.4):
+Get the installers from the [versioned release](https://github.com/jrynks/Killshot-releases/releases/tag/v0.1.0-beta.5):
 
 | Platform | Asset |
 | --- | --- |
-| Windows x64 | `Killshot-0.1.0-beta.4-win-x64.exe` |
-| Linux x64 | `Killshot-0.1.0-beta.4-linux-x86_64.AppImage` |
+| Windows x64 | `Killshot-0.1.0-beta.5-win-x64.exe` |
+| Linux x64 | `Killshot-0.1.0-beta.5-linux-x86_64.AppImage` |
 | Verification | `SHA256SUMS.txt` and required third-party notices/materials |
 
 Use the [releases page](https://github.com/jrynks/Killshot-releases/releases),
@@ -86,7 +109,7 @@ repository; application source is not published here.
 - If an API-key or custom connection is shown as needing review, check the
   saved provider and model before relying on it. A listed preset alone does not
   establish that your account, deployment or plan is ready.
-- Save the recovery key separately from the operating folder. Additional local voice and
+- Keep the recovery passphrase separately from the operating folder. Additional local voice and
   transcription tools require downloads. Peer networking is optional and may ask
   for firewall approval.
 
@@ -94,19 +117,23 @@ repository; application source is not published here.
 
 If you plan to use VS Code on this device, install it before creating your first local Killshot profile. Killshot
 includes the platform-specific extension and its integrity manifest, installs
-the verified VSIX automatically, and updates an older extension previously
-installed by that app profile. Normal setup needs no separate VSIX download.
+the verified VSIX automatically, and on each launch updates an older Killshot
+extension, including in VS Code profiles that keep their own copy. Normal setup
+needs no separate VSIX download.
 Retry from **Global settings > Connections & services > Killshot for VS Code** if installation needs attention.
 
 Use normal Copilot Agent chat with `#killshotProjects`, `#killshotReadProject`
 and `#killshotSearchProject`, or an approved MCP client. Do not select
-`@killshot`; that deprecated chat entry was removed in extension 0.1.3 (this beta bundles 0.1.4).
+`@killshot`; that deprecated chat entry was removed in extension 0.1.3 (this beta bundles 0.2.1).
 Live project context requires Killshot to be open and unlocked. If the old chat
 entry remains after upgrading, save your work and restart VS Code.
 
 ## Upgrading and getting help
 
-Back up projects and save the recovery key before upgrading. Quit Killshot before
+Before upgrading, back up projects and keep your existing recovery key file: older
+copies of the operating folder still recover with it. This beta asks you to set a
+recovery passphrase, which replaces the key for the current folder; then back up
+the complete operating folder again. Quit Killshot before
 running an installer or replacing an AppImage. Moving from an alpha requires manual
 installation: older updaters may not discover this repository. No downgrade
 compatibility is promised. Beta update checks open downloads; they do not silently
@@ -126,7 +153,12 @@ No private support-upload route is established for this tester release.
 ## Third-party components
 
 The release includes per-platform notices and native media source materials, plus
-`Killshot-0.1.0-beta.4-image-third-party-sources.tar.gz` for the separately shipped
+`Killshot-0.1.0-beta.5-image-third-party-sources.tar.gz` for the separately shipped
 image libraries. It contains upstream sources, build recipes, patches, licenses
 and hashes. Third-party modification, replacement and relinking rights are not
 restricted by the proprietary evaluation terms.
+
+The online-video downloader is the unmodified yt-dlp 2026.12.06 standalone
+executable (GPL-3.0-or-later), a separate program listed in the notices. Its
+source, pinned dependencies and build instructions are at
+<https://github.com/yt-dlp/yt-dlp/tree/2026.12.06>.

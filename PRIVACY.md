@@ -10,7 +10,7 @@ business-critical data, or treat this notice as a compliance certification.
 Killshot keeps project records, originals, held AI work and backups in encrypted
 local storage. Credentials use native protected storage. Local encryption does
 not make data sent to a model service private from that service. Keep your
-recovery key separately; losing both protected access and the key can make
+recovery passphrase separately; losing both protected access and the passphrase can make
 projects unrecoverable.
 
 Additional local speech tools and models require downloads from their configured upstream
